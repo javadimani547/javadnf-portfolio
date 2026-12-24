@@ -63,3 +63,30 @@ const revealObserver = new IntersectionObserver(entries => {
 revealElements.forEach(element => {
     revealObserver.observe(element);
 });
+
+// CONTACT FORM
+const contactForm = document.getElementById("contactForm");
+
+if (contactForm) {
+    contactForm.addEventListener("submit", function(event) {
+        event.preventDefault();
+
+        const name = document.getElementById("clientName").value;
+        const email = document.getElementById("clientEmail").value;
+        const project = document.getElementById("projectType").value;
+        const message = document.getElementById("projectMessage").value;
+
+        const subject = encodeURIComponent("New Project Inquiry - JAVADNF");
+
+        const body = encodeURIComponent(
+            "Name: " + name + "\n" +
+            "Email: " + email + "\n" +
+            "Project Type: " + project + "\n\n" +
+            "Message:\n" + message
+        );
+
+        window.location.href =
+            "mailto:javadimani635@gmail.com?subject=" +
+            subject + "&body=" + body;
+    });
+}
