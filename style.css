@@ -1493,3 +1493,157 @@ footer p {
         gap: 30px;
     }
 }
+
+/* =========================
+   HIRE ME PAGE
+========================= */
+
+.hire-hero {
+    min-height: 480px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 100px 20px;
+}
+
+.hire-hero h1 {
+    max-width: 800px;
+    font-size: clamp(38px, 6vw, 68px);
+    line-height: 1.2;
+    margin: 25px 0;
+}
+
+.hire-hero h1 span {
+    color: var(--yellow);
+}
+
+.hire-hero p {
+    max-width: 650px;
+    line-height: 2;
+    margin-bottom: 30px;
+}
+
+.hire-services,
+.hire-process {
+    text-align: center;
+}
+
+.hire-services h2,
+.hire-process h2 {
+    margin: 20px 0 40px;
+}
+
+.hire-services h2 span,
+.hire-process h2 span {
+    color: var(--yellow);
+}
+
+.hire-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 22px;
+    max-width: 950px;
+    margin: 0 auto;
+}
+
+.hire-card {
+    background: var(--purple-dark);
+    border: 1px solid var(--purple-light);
+    border-radius: 14px;
+    padding: 30px;
+    text-align: left;
+    transition: 0.3s ease;
+}
+
+.hire-card:hover {
+    transform: translateY(-7px);
+    border-color: var(--yellow);
+}
+
+.hire-card > span {
+    color: var(--yellow);
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.hire-card h3 {
+    margin: 18px 0 12px;
+}
+
+.hire-card p {
+    line-height: 1.9;
+}
+
+.hire-cta {
+    text-align: center;
+    padding: 90px 20px;
+}
+
+.hire-cta h2 {
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.hire-cta p {
+    margin-bottom: 25px;
+    line-height: 1.8;
+}
+
+@media (max-width: 650px) {
+    .hire-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .hire-hero {
+        min-height: 400px;
+    }
+
+    .hire-hero h1 {
+        font-size: 38px;
+    }
+
+    .hire-cta h2 {
+        font-size: 26px;
+    }
+}
+
+/* HIRE ME SECTION */
+
+.hire-cta {
+    text-align: center;
+    padding: 90px 25px;
+    margin: 50px auto;
+    max-width: 1000px;
+    background: var(--purple-dark);
+    border: 1px solid var(--purple-light);
+    border-radius: 20px;
+}
+
+.hire-cta h2 {
+    font-size: clamp(28px, 4vw, 42px);
+    margin: 22px 0;
+    line-height: 1.4;
+}
+
+.hire-cta h2 span {
+    color: var(--yellow);
+}
+
+.hire-cta p {
+    max-width: 650px;
+    margin: 0 auto 30px;
+    line-height: 2;
+}
+
+.hire-cta .primary-btn {
+    display: inline-block;
+}
+
+@media (max-width: 650px) {
+    .hire-cta {
+        padding: 55px 20px;
+        margin: 30px 15px;
+    }
+}
